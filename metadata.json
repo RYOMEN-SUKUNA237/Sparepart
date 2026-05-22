@@ -1,0 +1,8 @@
+{
+  "name": "Apex Tuning",
+  "description": "Premium automotive e-commerce and portfolio platform for high-performance spare parts and tuning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
